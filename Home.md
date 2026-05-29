@@ -50,7 +50,7 @@ A estrutura foi organizada para facilitar:
 * [[12 - Testes de Interface - Teste 1]]
 * [[13 - Testes de Interface - Teste 2]]
 * [[14 - Evidências e Relatórios]]
-* [[15 - Roteiro da Apresentação Final]]
+
 
 ## Organização das entregas
 
