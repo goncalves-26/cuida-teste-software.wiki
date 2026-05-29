@@ -10,7 +10,7 @@ Este repositório foi criado para a disciplina **Teste de Software** e reúne a 
 
 **Tecnologias para auxílio ao cuidado familiar compartilhado da saúde de idosos.**
 
-O sistema foi pensado para ser simples, objetivo e coerente com o tema proposto, permitindo que familiares tenham maior organização, segurança e clareza no acompanhamento da saúde e da rotina de idosos.
+O sistema foi pensado para ser simples, objetivo e coerente com o tema proposto, permitindo que familiares tenham maior organização, segurança e clareza no acompanhamento da saúde e da rotina dos idosos.
 
 ## Componentes do sistema
 
@@ -36,25 +36,23 @@ A estrutura foi organizada para facilitar:
 
 ## Estrutura da Wiki
 
-1. [[01 - Objetivo Geral]]
-2. [[02 - Objetivos Específicos]]
-3. [[03 - Regras de Negócio]]
-4. [[04 - Histórias de Usuário]]
-5. [[05 - Requisitos do Sistema]]
-6. [[06 - Plano de Qualidade]]
-7. [[07 - FMEA]]
-8. [[08 - Matriz de Rastreabilidade]]
-9. [[09 - Modelagem dos Testes]]
-10. [[10 - Testes de API - Teste 1]]
-11. [[11 - Testes de API - Teste 2]]
-12. [[12 - Testes de Interface - Teste 1]]
-13. [[13 - Testes de Interface - Teste 2]]
-14. [[14 - Evidências e Relatórios]]
-15. [[15 - Roteiro da Apresentação Final]]
+* [[01 - Objetivo Geral]]
+* [[02 - Objetivos Específicos]]
+* [[03 - Regras de Negócio]]
+* [[04 - Histórias de Usuário]]
+* [[05 - Requisitos do Sistema]]
+* [[06 - Plano de Qualidade]]
+* [[07 - FMEA]]
+* [[08 - Matriz de Rastreabilidade]]
+* [[09 - Modelagem dos Testes]]
+* [[10 - Testes de API - Teste 1]]
+* [[11 - Testes de API - Teste 2]]
+* [[12 - Testes de Interface - Teste 1]]
+* [[13 - Testes de Interface - Teste 2]]
+* [[14 - Evidências e Relatórios]]
+* [[15 - Roteiro da Apresentação Final]]
 
 ## Organização das entregas
-
-A documentação foi estruturada com base nas atividades solicitadas durante a disciplina:
 
 ### 24/02 — Concepção
 
@@ -66,7 +64,7 @@ Inclui o planejamento de qualidade com base na ISO/IEC 25010, apresentando atrib
 
 ### FMEA, rastreabilidade e modelagem
 
-Inclui a análise de modos de falha, matriz FMEA, ações de controle, matriz de rastreabilidade e modelagem dos testes com técnicas abordadas na disciplina.
+Inclui análise de modos de falha, matriz FMEA, ações de controle, matriz de rastreabilidade e modelagem dos testes com técnicas abordadas na disciplina.
 
 ### N2 AT1 — Teste de Software
 
@@ -87,5 +85,5 @@ Ao longo do projeto, serão aplicadas técnicas como:
 
 ## Observação
 
-As evidências de execução dos testes serão registradas apenas após a realização prática dos testes no ambiente local, utilizando ferramentas como Postman, Robot Framework e SeleniumLibrary.
+As evidências de execução dos testes serão registradas apenas após a realização dos testes no ambiente local, utilizando ferramentas como Postman, Robot Framework e SeleniumLibrary.
 
