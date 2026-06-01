@@ -12,14 +12,14 @@ Postman
 Retornar sucesso na autenticação do usuário.
 
 ### Resultado Obtido
-O usuário foi autenticado com sucesso.
+Login realizado com sucesso.
 
 ### Status
 ✅ Aprovado
 
 ### Evidência
 
-Inserir captura de tela da execução do teste no Postman.
+<img width="1298" height="802" alt="CT-API-LOGIN-03" src="https://github.com/user-attachments/assets/350f1aee-12a0-488f-9bee-cf75f1ff45c5" />
 
 ---
 
