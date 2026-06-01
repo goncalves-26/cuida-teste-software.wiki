@@ -34,3 +34,21 @@ A ferramenta Postman foi utilizada para realizar testes manuais na API do sistem
   "email": "ana@email.com",
   "senha": "12345678"
 }
+
+## Validações realizadas
+
+- Status HTTP 200 OK  
+- Mensagem de resposta da API  
+- Autenticação correta do usuário  
+
+---
+
+## Resultado
+
+Os testes executados no Postman validaram o funcionamento correto do endpoint de login.
+
+---
+
+## Conclusão
+
+O Postman foi utilizado como ferramenta de teste manual para validação da API.
