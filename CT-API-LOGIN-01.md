@@ -28,10 +28,11 @@ Content-Type: application/json
 
 ---
 
-## Corpo da Requisição (Request Body)
+## Corpo da Requisição
 
 ```json
 {
   "email": "ana@email.com",
   "senha": "12345678"
 }
+
