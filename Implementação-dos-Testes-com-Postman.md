@@ -1,54 +1,59 @@
-## Implementação dos Testes com Postman
+# Implementação dos Testes com Postman
 
-### Ferramenta utilizada
-Postman
+## Ferramenta Utilizada
 
----
-
-### Objetivo
-A ferramenta Postman foi utilizada para realizar testes manuais na API do sistema CUIDA+, validando endpoints, requisições e respostas.
+**Postman**
 
 ---
 
-### Processo de Implementação
+## Objetivo
 
-- Criação de uma coleção no Postman chamada CUIDA+ API Tests  
-- Organização dos endpoints da API  
-- Configuração das requisições HTTP (GET, POST, etc.)  
-- Definição de headers (Content-Type: application/json)  
-- Envio de requisições com diferentes dados  
-- Validação das respostas retornadas  
+O Postman foi utilizado para realizar testes manuais na API do sistema **CUIDA+**, permitindo validar o funcionamento dos endpoints, das requisições enviadas e das respostas retornadas pelo servidor.
 
 ---
 
-### Caso de Teste Implementado
+## Processo de Implementação
 
-#### Login de usuário (POST /api/login)
+* Criação da coleção **CUIDA+ API Tests** no Postman;
+* Organização dos endpoints da API em categorias;
+* Configuração das requisições HTTP (GET, POST, PUT e DELETE);
+* Definição dos cabeçalhos necessários, como `Content-Type: application/json`;
+* Envio de requisições utilizando diferentes conjuntos de dados;
+* Validação dos códigos de resposta e das mensagens retornadas pela API.
 
-**Endpoint:** /api/login  
-**Método:** POST  
+---
 
-**Corpo da requisição:**
+## Caso de Teste Implementado
+
+### Login de Usuário
+
+**Endpoint:** `/api/login`
+**Método:** `POST`
+
+#### Corpo da Requisição
+
 ```json
 {
   "email": "ana@email.com",
   "senha": "12345678"
 }
+```
 
-## Validações realizadas
+#### Validações Realizadas
 
-- Status HTTP 200 OK  
-- Mensagem de resposta da API  
-- Autenticação correta do usuário  
+* Verificação do retorno do status HTTP **200 OK**;
+* Validação da mensagem retornada pela API;
+* Confirmação da autenticação correta do usuário;
+* Verificação do recebimento do token de acesso (quando aplicável).
 
 ---
 
 ## Resultado
 
-Os testes executados no Postman validaram o funcionamento correto do endpoint de login.
+Os testes executados no Postman demonstraram o funcionamento correto do endpoint de login, validando a autenticação do usuário e o retorno esperado da API.
 
 ---
 
 ## Conclusão
 
-O Postman foi utilizado como ferramenta de teste manual para validação da API.
+O Postman foi utilizado com sucesso como ferramenta de teste manual para validar os serviços disponibilizados pela API do sistema **CUIDA+**, contribuindo para a verificação da confiabilidade e do correto funcionamento das funcionalidades implementadas.
