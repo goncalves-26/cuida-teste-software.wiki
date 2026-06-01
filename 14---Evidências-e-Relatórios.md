@@ -42,4 +42,4 @@ O sistema retornou a mensagem "Usuário não encontrado".
 
 ### Evidência
 
-Inserir captura de tela da execução do teste no Postman.
+<img width="1297" height="799" alt="CT-API-LOGIN-04" src="https://github.com/user-attachments/assets/f11bba2f-7233-4bbb-be0c-c13833c0c293" />
